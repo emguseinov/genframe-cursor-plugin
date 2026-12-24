@@ -1,0 +1,15 @@
+{
+  "name": "genframe",
+  "displayName": "genframe",
+  "version": "1.0.0",
+  "description": "Create pictures, short videos and SVG vectors with many AI models, right from the editor. Upscale pictures, remove backgrounds and reuse earlier results. Sign in with your genframe account; no API key needed.",
+  "author": {
+    "name": "Graphicmania OÜ",
+    "email": "info@genframe.ai"
+  },
+  "homepage": "https://genframe.ai/mcp/",
+  "repository": "https://github.com/emguseinov/genframe-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["image generation", "video generation", "text to image", "image to video", "svg", "vector", "upscale", "background removal", "design", "mcp"]
+}
